@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Author correction · Order within Chaos · ICML 2026</title><meta name="description" content="Corrections to Tables 1 and 2 of Order within Chaos, with a comparison of published and corrected results for FLAME and the baselines."><style>:root{--ink:#132f36;--green:#006654;--line:#cbd9d5;--paper:#fcfcf9;--soft:#52666a;color:var(--ink);background:var(--paper);font:17px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{max-width:850px;padding:0 34px;margin:auto}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid #b65722;outline-offset:3px}
+.bar,footer,nav,.tools{display:flex;align-items:center;flex-wrap:wrap}
+.bar,footer{justify-content:space-between;gap:8px;border-top:4px solid var(--green);padding:18px 0;color:var(--soft);font-size:14px}
+.bar span,footer span,.tag{color:var(--green);font-weight:700;letter-spacing:.105em;text-transform:uppercase;font-size:12px}
+.bar{border-bottom:1px solid var(--line);margin-bottom:40px}
+header .tag{display:flex;gap:11px;align-items:center}
+header .tag:before{content:"";width:24px;height:2px;background:var(--green)}
+h1,h2,.sub{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-wrap:balance;line-height:1.14}
+h1{font-size:clamp(40px,7.1vw,69px);letter-spacing:-.042em;margin:12px 0}
+.sub{font-size:clamp(21px,3.2vw,29px);letter-spacing:-.016em;line-height:1.28;max-width:735px;margin:0}
+.by,.note{font-size:15px;line-height:1.55;color:var(--soft)}
+.by{margin:16px 0 27px}
+p{margin:0 0 16px}
+.lead{font-size:19px;line-height:1.53}
+.tools{gap:10px;margin:24px 0 33px}
+.tools a{font-weight:600;text-decoration:none;border:1px solid var(--green);padding:10px 17px;border-radius:5px;font-size:15px}
+.tools a:first-child,.tools a:hover{background:var(--green);color:white}
+.tools a:first-child:hover{background:#04483d}
+nav{gap:10px 28px;border-block:1px solid var(--line);padding:15px 0;font-weight:600;font-size:14px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding:35px 0 31px;scroll-margin-top:6px}
+section+section,#detection{border-top:1px solid var(--line)}
+section>:last-child{margin-bottom:0}
+h2{font-size:clamp(28px,4vw,36px);letter-spacing:-.027em;margin:8px 0 18px}
+h3{font-size:17px;margin:22px 0 8px}
+.scroll{overflow-x:auto;margin:20px 0 18px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.4;white-space:nowrap}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line)}
+thead{background:#e9f0ed;font-size:14px}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+tr>:last-child{color:var(--green);background:#e0eee9}
+tbody tr>:last-child{background:#eff6f2}
+tbody tr:hover>*{background:#e9f0ed}
+details{margin:18px 0 0}
+summary{cursor:pointer;color:var(--green);font-weight:600;font-size:15px;padding:5px 0}
+.entry{border-top:1px solid var(--line);padding:13px 0;display:grid;grid-template-columns:135px 1fr;gap:12px;font-size:15px}
+.entry a{display:inline-block}
+footer{font-size:14px;border-top-width:2px;padding-bottom:36px}
+@media(max-width:640px){
+:root{font-size:16px}body{padding:0 18px}.bar{margin-bottom:28px;font-size:12px}.bar span,.tag{font-size:11px}
+.by{font-size:14px;margin:15px 0 21px}.lead{font-size:17px}
+.tools{margin:19px 0 26px;gap:6px}.tools a{padding:10px 9px;font-size:13px}
+nav{gap:8px 16px;font-size:13px}
+section{padding:27px 0}th,td{padding:10px 6px}table,thead{font-size:13px}
+.entry{display:block}.entry b{display:block;margin-bottom:5px}
+.entry a{display:inline}.scroll{margin:15px 0}
+#localization table,#localization tbody,#localization tr{display:block}
+#localization thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#localization tr{display:grid;grid-template-columns:1fr 1fr auto;border-top:1px solid var(--line);padding:10px 0 5px}
+#localization td,#localization th{border:0;padding:6px;font-size:14px}
+#localization .num{grid-column:span 1;text-align:left}
+#localization td:nth-child(4){grid-column:1}
+#localization td:last-child{grid-column:2/4}
+#localization .num:before{font-size:12px;margin-right:6px}
+#localization td:nth-child(4):before{content:'Published'}
+#localization td:last-child:before{content:'Corrected'}
+}
+@media(max-width:365px){body{padding:0 12px}table,thead{font-size:12px}th,td{padding:10px 3px}}
+@media print{
+@page{margin:16mm;size:A4}body{padding:0;max-width:none}
+:root{font-size:10.5pt;line-height:1.4;background:white}nav,footer,.tools,summary{display:none}
+.bar{margin-bottom:15px;padding:8px 0}h1{font-size:32pt}.sub{font-size:16pt}
+.lead{font-size:12pt}.by,.note,.entry{font-size:9.5pt}.by{margin:9px 0}
+h2{font-size:18pt;margin:5px 0 8px}h3{font-size:11pt;margin:10px 0}
+section{padding:10px 0}p{margin:0 0 8px}.scroll{overflow:visible;margin:9px 0}
+table,thead{font-size:9pt}td,th{padding:4px 8px}table,section:not(#detection){break-inside:avoid}
+h2,h3{break-after:avoid}details::details-content{content-visibility:visible}
+.entry{padding:8px 0}.entry a{display:inline}
+}
+</style></head><body><header id="top"><div class="bar"><span>FLAME &nbsp; / &nbsp; ICML 2026</span><time datetime="2026-12-26">26 December 2026</time></div>
+<div class="tag">Author correction</div><h1>Order within Chaos</h1><p class="sub">Capturing Intrinsic Energy Anomalies for <span style="white-space:nowrap">AI-Manipulated</span> Image Forgery Localization</p><p class="by">Yiming Wang, Baiqi Wu, Qingming Li, Jiahao Chen, Tong Zhang, and Shouling Ji</p>
+<p class="lead">We corrected several entries in Tables 1 and 2. These corrections do not change the paper’s main conclusions.</p><div class="tools"><a href="revised_paper.pdf">Revised paper (PDF)</a> <a href="corrected-values.csv" download>Tables 1 and 2 (CSV)</a></div></header>
+<main>
+<section id="detection"><div class="tag">Table 2 · Page 7</div><h2>Image-level forgery detection</h2>
+<p class="">An AI coding assistant used to format Table 2 appears to have inserted randomly generated placeholders for two baselines, <strong>SAFIRE</strong> and <strong>SparseViT</strong>. We failed to check these entries against the experimental records before submission. We apologize for this oversight.</p>
+<p class="">We replaced the placeholders with measured results and recalculated both baselines’ averages. For <strong>FLAME</strong> and <strong>FLAME-F</strong>, only the averages changed. The individual dataset scores remain unchanged.</p>
+<p class="note">Values show mean accuracy (ACC) / average precision (AP) across the five datasets from CoCoGLIDE through Flux Kontext.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Detection averages"><table><thead><tr><th scope="col">Method</th><th scope="col" class="num">Published mean</th><th scope="col" class="num">Corrected mean</th></tr></thead><tbody><tr><th scope="row">SAFIRE</th><td class="num">0.517 / 0.566</td><td class="num"><strong>0.532 / 0.527</strong></td></tr><tr><th scope="row">SparseViT</th><td class="num">0.529 / 0.534</td><td class="num"><strong>0.562 / 0.617</strong></td></tr><tr><th scope="row">FLAME</th><td class="num">0.639 / 0.677</td><td class="num"><strong>0.739 / 0.777</strong></td></tr><tr><th scope="row">FLAME-F</th><td class="num">0.715 / 0.755</td><td class="num"><strong>0.775 / 0.807</strong></td></tr></tbody></table></div>
+</section>
+<section id="localization"><div class="tag">Table 1 · Page 7</div><h2>Pixel-level localization</h2>
+<p class="">We corrected two transcription errors and one rounding error. These changes also affected the mean F1 score for SparseViT.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Localization corrections"><table><thead><tr><th scope="col">Method</th><th scope="col">Dataset</th><th scope="col">Metric</th><th scope="col" class="num">Published</th><th scope="col" class="num">Corrected</th></tr></thead><tbody><tr><th scope="row">SAFIRE</th><td>MagicBrush</td><td>F1</td><td class="num">0.485</td><td class="num"><strong>0.385</strong></td></tr><tr><th scope="row">SIDA</th><td>NanoBanana</td><td>IoU</td><td class="num">0.005</td><td class="num"><strong>0.006</strong></td></tr><tr><th scope="row">SparseViT</th><td>NanoBanana</td><td>F1</td><td class="num">0.049</td><td class="num"><strong>0.040</strong></td></tr><tr><th scope="row">SparseViT</th><td>Average</td><td>F1</td><td class="num">0.170</td><td class="num"><strong>0.168</strong></td></tr></tbody></table></div>
+</section>
+<section id="resources"><div class="tag"></div><h2>Paper, results and code</h2>
+<div class="entry"><b>Paper</b><div><a href="revised_paper.pdf">Revised PDF</a> · <a href="https://proceedings.mlr.press/v306/wang26iy.html">Published paper</a> · <a href="https://arxiv.org/abs/2606.02178">arXiv</a> · <a href="https://arxiv.org/pdf/2606.02178">Latest arXiv PDF</a></div></div>
+<div class="entry"><b>Results</b><div><a href="corrected-values.csv" download>Tables 1 and 2 · Published and corrected values (CSV)</a></div></div>
+<div class="entry"><b>Software</b><div><a href="https://github.com/phoenixnir/FLAME">FLAME code</a> · <a href="https://github.com/phoenixnir/FLAME/releases/tag/v0.2.0">Model weights and configuration (v0.2.0)</a></div></div>
+</section></main><footer><span>FLAME &nbsp; / &nbsp; ICML 2026</span><a href="#top">Back to top ↑</a></footer></body></html>

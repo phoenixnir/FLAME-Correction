@@ -1,0 +1,41 @@
+Table,PDF page,Method,Dataset or average,Metric,As published (PMLR),Corrected,Datasets in average
+1,7,SAFIRE,MagicBrush,F1,0.485,0.385,
+1,7,SIDA,NanoBanana,IoU,0.005,0.006,
+1,7,SparseViT,NanoBanana,F1,0.049,0.040,
+1,7,SparseViT,Average,F1,0.170,0.168,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,SAFIRE,MagicBrush,ACC,0.525,0.500,
+2,7,SAFIRE,MagicBrush,AP,0.640,0.590,
+2,7,SAFIRE,SID,ACC,0.596,0.500,
+2,7,SAFIRE,SID,AP,0.570,0.485,
+2,7,SAFIRE,CoCoGLIDE,ACC,0.481,0.500,
+2,7,SAFIRE,CoCoGLIDE,AP,0.481,0.499,
+2,7,SAFIRE,AutoSplice,ACC,0.462,0.612,
+2,7,SAFIRE,AutoSplice,AP,0.623,0.603,
+2,7,SAFIRE,NanoBanana,ACC,0.570,0.550,
+2,7,SAFIRE,NanoBanana,AP,0.592,0.542,
+2,7,SAFIRE,Qwen-Image,ACC,0.454,0.500,
+2,7,SAFIRE,Qwen-Image,AP,0.644,0.499,
+2,7,SAFIRE,Flux Kontext,ACC,0.616,0.500,
+2,7,SAFIRE,Flux Kontext,AP,0.492,0.493,
+2,7,SAFIRE,Average,ACC,0.517,0.532,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,SAFIRE,Average,AP,0.566,0.527,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,SparseViT,MagicBrush,ACC,0.486,0.559,
+2,7,SparseViT,MagicBrush,AP,0.487,0.691,
+2,7,SparseViT,SID,ACC,0.511,0.646,
+2,7,SparseViT,SID,AP,0.555,0.681,
+2,7,SparseViT,CoCoGLIDE,ACC,0.536,0.550,
+2,7,SparseViT,CoCoGLIDE,AP,0.508,0.670,
+2,7,SparseViT,AutoSplice,ACC,0.572,0.615,
+2,7,SparseViT,AutoSplice,AP,0.478,0.706,
+2,7,SparseViT,NanoBanana,ACC,0.508,0.582,
+2,7,SparseViT,NanoBanana,AP,0.523,0.613,
+2,7,SparseViT,Qwen-Image,ACC,0.541,0.564,
+2,7,SparseViT,Qwen-Image,AP,0.607,0.597,
+2,7,SparseViT,Flux Kontext,ACC,0.490,0.500,
+2,7,SparseViT,Flux Kontext,AP,0.553,0.499,
+2,7,SparseViT,Average,ACC,0.529,0.562,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,SparseViT,Average,AP,0.534,0.617,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,FLAME,Average,ACC,0.639,0.739,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,FLAME,Average,AP,0.677,0.777,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,FLAME-F,Average,ACC,0.715,0.775,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
+2,7,FLAME-F,Average,AP,0.755,0.807,"CoCoGLIDE, AutoSplice, NanoBanana, Qwen-Image, Flux Kontext"
